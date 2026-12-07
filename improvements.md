@@ -10,3 +10,6 @@
 - when i click project in dropdown it won't scroll
 - try make structure clean and clear
 - scroll is little slow
+- update about write your own desc
+- rename luffy d monkey -> monkey d luffy
+- 
